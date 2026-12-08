@@ -11,7 +11,9 @@ classes:
   - wide
 permalink: /
 sidebar:
-  nav: subpages
+  nav:
+    - subpages
+    - casestudies
 ---
 
 <div class="hexbox hexgridcorner">
