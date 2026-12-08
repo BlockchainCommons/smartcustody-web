@@ -57,6 +57,16 @@ _**Latest News:** Added [Improving Multisig Custody with Request & Response](htt
 
 We are also preparing to work on [the second edition of the book](https://github.com/BlockchainCommons/SmartCustodyBook/blob/master/TODO.md), which will dramatically expand the content and include new hardware wallets, a multisignature scenario, and information on fidicuary multisigs. You can help us realize this new edition by becoming a [sponsor](https://www.smartcustody.com/sponsors/), either as a [recurring patron at GitHub](https://github.com/sponsors/BlockchainCommons) or by [supporting #SmartCustody with Bitcoins through our BTCPay](https://btcpay.blockchaincommons.com/). Let us know that it's #SmartCustody that interests you!
 
+## The Case Studies
+
+A look at how manufactured hardware devices and released software apps meet #SmartCustody and Gordian ideals.
+
+* [Overview](/case-study/) — Details of case study criteria.
+   * [Blockchain Commons Seed Tool](/case-study/seedtool-ios/) — Airgapped Software Wallet.
+   * [Foundation Devices Passport](/case-study/passport/) — Second-generation Airgapped Hardware Wallet.
+   * [Foundation Devices Passport Prime](/case-study/passport-prime/) — Third-generation Airgapped Hardware Wallet.
+   * [Sparrow Bitcoin Wallet](/case-study/sparrow/) — Software Wallet & Transaction Coordinator.
+
 ## The Articles
 
 In advance of the new edition of the book, we are also researching and publishing other articles on #SmartCustody, which can all be found at our [Smart Custody Repo](https://github.com/BlockchainCommons/SmartCustody). These articles focus on some of the newer technologies, which allow even better #SmartCustody.
@@ -97,11 +107,3 @@ A video focusing on their usage of our PQC libraries highlights some of the work
 
 {% include video id="ZfsH2fIHCIA" provider="youtube" %}
 
-### Case Studies
-
-A look at how manufactured hardware devices and released software apps meet #SmartCustody and Gordian ideals.
-
-* [Overview](https://github.com/BlockchainCommons/SmartCustody/blob/master/Docs/Case-Studies-Overview.md) — Details of case study criteria.
-   * [Blockchain Commons Seed Tool](https://github.com/BlockchainCommons/SmartCustody/blob/master/Docs/Case-Study-SeedTool.md) — Airgapped Hardware Wallet.
-   * [Foundation Devices Passport](https://github.com/BlockchainCommons/SmartCustody/blob/master/Docs/Case-Study-Passport.md) — Airgapped Hardware Wallet.
-   * [Sparrow Bitcoin Wallet](https://github.com/BlockchainCommons/SmartCustody/blob/master/Docs/Case-Study-Sparrow.md) — Software Wallet & Transaction Coordinator.
