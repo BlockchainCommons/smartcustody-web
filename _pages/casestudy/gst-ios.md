@@ -25,9 +25,9 @@ This Case Study should not be taken as a review, as it covers one of Blockchain 
 
 Gordian Seed Tool is an iOS app that can also be run on MacOS devices. It stores seeds and also allows the transfer of those seeds via a variety of specifications, the backup of seeds via SSKR and other methods, and the usage of seeds to sign PSBTs. Gordian Seed Tool's prime means of interacting with other devices is through airgapped QRs, though it can also transfer text via a variety of means.
 
-* **App Store:** https://apps.apple.com/us/app/gordian-seed-tool/id1545088229
-* **Repo:** https://github.com/BlockchainCommons/GordianSeedTool-iOS
-* **Manual:** https://github.com/BlockchainCommons/GordianSeedTool-iOS/blob/master/Docs/MANUAL.md
+* **App Store:** [https://apps.apple.com/us/app/gordian-seed-tool/id1545088229](https://apps.apple.com/us/app/gordian-seed-tool/id1545088229)
+* **Repo:** [https://github.com/BlockchainCommons/GordianSeedTool-iOS](https://github.com/BlockchainCommons/GordianSeedTool-iOS)
+* **Manual:** [https://github.com/BlockchainCommons/GordianSeedTool-iOS/blob/master/Docs/MANUAL.md](https://github.com/BlockchainCommons/GordianSeedTool-iOS/blob/master/Docs/MANUAL.md)
 
 Seed Tool does not create transactions nor send them to the network. It is a seed storage and offline signing app.
 

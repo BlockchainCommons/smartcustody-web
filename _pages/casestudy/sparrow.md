@@ -23,10 +23,10 @@ Sparrow is a desktop wallet that can be used as a networked wallet or a transact
 
 Sparrow is a desktop Bitcoin wallet available for OSX, Windows, and Linux. It is fully featured, and can act both as a transaction coordinator and as a seed generator, seed vault, and cosigner, as the user prefers. It also has extensive interoperability with numerous connected and airgapped hardware wallets.
 
-* **Website:** https://sparrowwallet.com/
-* **Repo:** https://github.com/sparrowwallet/sparrow
-* **Downloads:** https://sparrowwallet.com/download/
-* **Documentation:** https://sparrowwallet.com/docs/
+* **Website:** [https://sparrowwallet.com/](https://sparrowwallet.com/)
+* **Repo:** [https://github.com/sparrowwallet/sparrow](https://github.com/sparrowwallet/sparrow)
+* **Downloads:** [https://sparrowwallet.com/download/](https://sparrowwallet.com/download/)
+* **Documentation:** [https://sparrowwallet.com/docs/](https://sparrowwallet.com/docs/)
 
 ## Usage
 

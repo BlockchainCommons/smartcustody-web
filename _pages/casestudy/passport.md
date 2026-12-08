@@ -23,8 +23,8 @@ Foundation Devices' Passport Founder's Edition is an airgapped HD hardware walle
 
 Foundation Devices is a second-generation hardware wallet that holds seeds and connects to transaction coordinators through either QR codes or data transferred on a MicroSD card. It depends on a chosen transaction coordinator for transactions, simply signing acceptable PSBTs when it's passed them and allowing the transaction coordinator to do transmission.
 
-* **Web Site:** https://docs.foundation.xyz/passport/manual-setup
-* **GitHub:** https://github.com/Foundation-Devices
+* **Web Site:** [https://docs.foundation.xyz/passport/manual-setup](https://docs.foundation.xyz/passport/manual-setup)
+* **GitHub:** [https://github.com/Foundation-Devices](https://github.com/Foundation-Devices)
 
 ## Usage
 

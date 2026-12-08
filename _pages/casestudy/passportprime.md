@@ -23,8 +23,8 @@ Foundation Devices' Passport Prime is an airgapped HD hardware wallet that acts 
 
 Passport Prime is what you could call a third-generation hardware wallet. Foundation Devices previously produced two second-generation wallets, the Passport Founder's Edition and the Passport Core, which offered airgapped QR transmission, the first with a grayscale screen, the second with a color screen. Passport Prime is a totally new offering that has a larger color touchscreen and airgapped transmission managed by a secure bluetooth protocol called [QuantumLink](https://foundation.xyz/blog/quantumlink-reinventing-secure-wireless-communication). It also has a more fully featured operating system called KeyOS that allows third parties to produce their own applications for the system. Finally, it can also be used to store other secrets, such as FIDO keys, 2FA codes, and files.
 
-* **Web Site:** https://foundation.xyz/products/passport-prime
-* **GitHub:** https://github.com/Foundation-Devices
+* **Web Site:** [https://foundation.xyz/products/passport-prime](https://foundation.xyz/products/passport-prime)
+* **GitHub:** [https://github.com/Foundation-Devices](https://github.com/Foundation-Devices)
 
 ## Usage
 
