@@ -6,7 +6,7 @@ header:
   overlay_image: /assets/images/qr-background-lock.jpg
   og_image: /assets/images/sc-card.jpg
 title: Passport Prime (KeyOS 1.4.1 / App Version 2.3.7)
-tagline: A #SmartCustody Case Study
+tagline: "A #SmartCustody Case Study"
 hide_description: true
 classes:
   - wide
