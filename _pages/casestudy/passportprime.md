@@ -10,7 +10,7 @@ subtitle: A #SmartCustody Case Study
 hide_description: true
 classes:
   - wide
-permalink: /case-study/passportprime.md
+permalink: /case-study/passport-prime/
 sidebar:
   nav: subpages
 ---
