@@ -12,7 +12,9 @@ classes:
   - wide
 permalink: /case-study/passport/
 sidebar:
-  nav: subpages
+  nav:
+    - casestudies
+    - subpages
 ---
 
 Foundation Devices' Passport Founder's Edition is an airgapped HD hardware wallet that acts as a _seed generator_, _seed vault_, and _cosigner_.
