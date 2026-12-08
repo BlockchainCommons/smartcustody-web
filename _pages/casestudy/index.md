@@ -50,6 +50,7 @@ Blockchain Commons' [#SmartCustody model](/) is a risk-modeling system where use
 
 The case studies to date suggest that the following adversaries are defeated (or at least impaired) by the various wallets. The wallets to the left are airgapped wallets being used as seed holders, those to the right are software wallets being used as transaction coordinators. Adversaries that are irrelevent to a role are not noted.
 
+
 <table>
   <tr>
     <td></td>
@@ -179,6 +180,7 @@ The case studies to date suggest that the following adversaries are defeated (or
     <td><b><font color="DarkGreen">Yes</font></b></td>
   </tr>
 </table>
+
 
 ## More Case Studies
 
