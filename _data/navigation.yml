@@ -14,6 +14,8 @@ main:
 subpages:
   - title: "Main Site"
     children:
+    - title: "Home Page"
+      url: /
     - title: "The Book (PDF)"
       url: https://bit.ly/SmartCustodyBookV101
     - title: "The Articles"
