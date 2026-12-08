@@ -20,3 +20,15 @@ subpages:
       url: https://github.com/BlockchainCommons/SmartCustody?tab=readme-ov-file#smartcustody-scenarios
     - title: "Book Files"
       url: https://github.com/BlockchainCommons/SmartCustodyBook
+casestudies:
+  - title: "Case Studies"
+    children:
+    - title: "Gordian Seedtool iOS"
+      url: /case-study/seedtool-ios/
+    - title: "Passport Founder's"
+      url: /case-study/passport/
+    - title: "Passport Prime"
+      url: /case-study/passport-prime/
+    - title: "Sparrow"
+      url: /case-study/sparrow/
+      
