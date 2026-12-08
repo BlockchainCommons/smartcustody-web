@@ -181,8 +181,7 @@ The case studies to date suggest that the following adversaries are defeated (or
   </tr>
 </table>
 
-
-## More Case Studies
+<h2>More Case Studies</h2>
 
 We would love to have more case studies to exemplify how second- and third-generation wallets (and beyond) apply the Gordian Principles and foil the #SmartCustody Adversaries.
 
