@@ -12,7 +12,9 @@ classes:
   - wide
 permalink: /case-study/passport-prime/
 sidebar:
-  nav: subpages
+  nav:
+    - casestudies
+    - subpages
 ---
 
 Foundation Devices' Passport Prime is an airgapped HD hardware wallet that acts as a _seed generator_, _seed vault_, and _cosigner_. To create transactions, it depends on a _transaction coordinator_, a role that can be managed by "Envoy by Foundation", which is software available for iOS or Android, or over a dozen third-party apps.
