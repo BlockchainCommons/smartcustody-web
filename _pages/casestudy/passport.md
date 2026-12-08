@@ -28,7 +28,7 @@ Foundation Devices is a second-generation hardware wallet that holds seeds and c
 
 ## Usage
 
-<img src="https://raw.githubusercontent.com/BlockchainCommons/SmartCustody/master/Images/casestudy/cs-passport-1.jpg" width=350 align="right">
+<img src="/assets/screenshots/passport.jpg" width=350 align="right">
 
 The Passport Founder's Edition holds seeds, whose xpubs it shares with a chosen transaction coordinator, which will act as creator and transmitter of transactions, as well as being a watch-only wallet. Transactions are then prepared by the transaction coordinator and sent to the Passport Founder's Edition via airgap (or MicroSD) for signing.
 
