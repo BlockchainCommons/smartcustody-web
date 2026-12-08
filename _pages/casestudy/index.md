@@ -99,7 +99,6 @@ The case studies to date suggest that the following adversaries are defeated (or
     <td></td>
   </tr>    
   <tr>
-  <tr>
     <td><b>Disaster</b></td>
     <td><b><font color="Army Green">Partial</font></b></td>
     <td><b><font color="Army Green">Partial</font></b></td>
