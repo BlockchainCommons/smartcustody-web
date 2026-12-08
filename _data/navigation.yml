@@ -23,6 +23,8 @@ subpages:
 casestudies:
   - title: "Case Studies"
     children:
+    - title: "Overview"
+      url: /case-study/
     - title: "Gordian Seedtool iOS"
       url: /case-study/seedtool-ios/
     - title: "Passport Founder's"
